@@ -1,0 +1,375 @@
+{
+  "fase2": {
+    "corr_con_clase": {
+      "voltaje_v": 0.0333,
+      "corriente_a": 0.593,
+      "factor_potencia": 0.0798,
+      "temperatura_c": 0.0938,
+      "humedad_pct": -0.0664,
+      "velocidad_viento": -0.0025,
+      "p_kw": 0.6013,
+      "capacidad_mw": -0.0162,
+      "anio_instalacion": 0.0003,
+      "consumo_kwh": 0.8078
+    },
+    "pct_critico_antes_2005": 4.819174541824436,
+    "pct_critico_desde_2005": 5.066520861674232
+  },
+  "fase3": {
+    "filas": {
+      "train": 3150106,
+      "val": 674936,
+      "test": 674958,
+      "features": 28
+    },
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 68,
+      "convergio": true,
+      "seg": 40.3
+    },
+    "xgb": {
+      "techo_arboles": 1000,
+      "learning_rate": 0.05,
+      "arboles_optimos": 465,
+      "seg": 815.7
+    },
+    "nn": {
+      "epocas_entrenadas": 60,
+      "filas_train_usadas": 1000000,
+      "epoca_val_loss_minima": 51,
+      "epoca_divergencia_sostenida": 21,
+      "seg": 548.0
+    },
+    "metricas_test": {
+      "Regresion Logistica": {
+        "macro_f1": 0.6929312082150304,
+        "accuracy": 0.8337555818287953,
+        "recall_por_clase": {
+          "Nominal": 0.9260645953267863,
+          "Elevada": 0.6677884302604108,
+          "Critica": 0.36809485313931556
+        },
+        "precision_por_clase": {
+          "Nominal": 0.8879479342968817,
+          "Elevada": 0.6789109428834278,
+          "Critica": 0.7738402467426198
+        }
+      },
+      "XGBoost": {
+        "macro_f1": 0.7409498042274811,
+        "accuracy": 0.8597631260019142,
+        "recall_por_clase": {
+          "Nominal": 0.9490137148662378,
+          "Elevada": 0.6876193968499932,
+          "Critica": 0.468636785532501
+        },
+        "precision_por_clase": {
+          "Nominal": 0.8986311802312764,
+          "Elevada": 0.7463265266820304,
+          "Critica": 0.7745064080360236
+        }
+      },
+      "Red Neuronal": {
+        "macro_f1": 0.7409081286235887,
+        "accuracy": 0.8591497545032432,
+        "recall_por_clase": {
+          "Nominal": 0.95294192346766,
+          "Elevada": 0.670964460400168,
+          "Critica": 0.484984580376658
+        },
+        "precision_por_clase": {
+          "Nominal": 0.8950251861629169,
+          "Elevada": 0.7546514644546295,
+          "Critica": 0.7507763615295481
+        }
+      }
+    },
+    "C1": [
+      {
+        "escenario": "Todo el test",
+        "modelo": "Regresion Logistica",
+        "filas": 674958,
+        "criticos_reales": 33399,
+        "tp": 12294,
+        "fp": 3593,
+        "fn": 21105,
+        "recall": 0.36809485313931556,
+        "precision": 0.7738402467426198
+      },
+      {
+        "escenario": "Todo el test",
+        "modelo": "XGBoost",
+        "filas": 674958,
+        "criticos_reales": 33399,
+        "tp": 15652,
+        "fp": 4557,
+        "fn": 17747,
+        "recall": 0.468636785532501,
+        "precision": 0.7745064080360236
+      },
+      {
+        "escenario": "Todo el test",
+        "modelo": "Red Neuronal",
+        "filas": 674958,
+        "criticos_reales": 33399,
+        "tp": 16198,
+        "fp": 5377,
+        "fn": 17201,
+        "recall": 0.484984580376658,
+        "precision": 0.7507763615295481
+      },
+      {
+        "escenario": "Temp > 30 C (cualquier zona)",
+        "modelo": "Regresion Logistica",
+        "filas": 93915,
+        "criticos_reales": 9223,
+        "tp": 2954,
+        "fp": 587,
+        "fn": 6269,
+        "recall": 0.3202862409194405,
+        "precision": 0.8342276193165772
+      },
+      {
+        "escenario": "Temp > 30 C (cualquier zona)",
+        "modelo": "XGBoost",
+        "filas": 93915,
+        "criticos_reales": 9223,
+        "tp": 4056,
+        "fp": 1378,
+        "fn": 5167,
+        "recall": 0.439770139867722,
+        "precision": 0.7464114832535885
+      },
+      {
+        "escenario": "Temp > 30 C (cualquier zona)",
+        "modelo": "Red Neuronal",
+        "filas": 93915,
+        "criticos_reales": 9223,
+        "tp": 4014,
+        "fp": 1336,
+        "fn": 5209,
+        "recall": 0.43521630705844083,
+        "precision": 0.7502803738317757
+      },
+      {
+        "escenario": "Zonas industriales (cualquier temp)",
+        "modelo": "Regresion Logistica",
+        "filas": 256731,
+        "criticos_reales": 24851,
+        "tp": 10378,
+        "fp": 2793,
+        "fn": 14473,
+        "recall": 0.4176089493380548,
+        "precision": 0.78794320856427
+      },
+      {
+        "escenario": "Zonas industriales (cualquier temp)",
+        "modelo": "XGBoost",
+        "filas": 256731,
+        "criticos_reales": 24851,
+        "tp": 13093,
+        "fp": 3546,
+        "fn": 11758,
+        "recall": 0.5268600861132349,
+        "precision": 0.7868862311436985
+      },
+      {
+        "escenario": "Zonas industriales (cualquier temp)",
+        "modelo": "Red Neuronal",
+        "filas": 256731,
+        "criticos_reales": 24851,
+        "tp": 13566,
+        "fp": 4214,
+        "fn": 11285,
+        "recall": 0.5458935254114523,
+        "precision": 0.7629921259842519
+      },
+      {
+        "escenario": "Industriales y temp > 30 C",
+        "modelo": "Regresion Logistica",
+        "filas": 35872,
+        "criticos_reales": 6498,
+        "tp": 2473,
+        "fp": 427,
+        "fn": 4025,
+        "recall": 0.38057863958140964,
+        "precision": 0.8527586206896551
+      },
+      {
+        "escenario": "Industriales y temp > 30 C",
+        "modelo": "XGBoost",
+        "filas": 35872,
+        "criticos_reales": 6498,
+        "tp": 3354,
+        "fp": 1050,
+        "fn": 3144,
+        "recall": 0.5161588180978762,
+        "precision": 0.7615803814713896
+      },
+      {
+        "escenario": "Industriales y temp > 30 C",
+        "modelo": "Red Neuronal",
+        "filas": 35872,
+        "criticos_reales": 6498,
+        "tp": 3316,
+        "fp": 1013,
+        "fn": 3182,
+        "recall": 0.510310864881502,
+        "precision": 0.765996765996766
+      }
+    ],
+    "C2": {
+      "varianza_por_componente": [
+        0.25041442796978824,
+        0.2502702324619447,
+        0.2496980277502249,
+        0.24961731181804211
+      ],
+      "loadings": {
+        "PC1": {
+          "voltaje_v": 0.6608,
+          "corriente_a": 0.6076,
+          "factor_potencia": 0.3913,
+          "temperatura_c": 0.2025
+        },
+        "PC2": {
+          "voltaje_v": -0.2176,
+          "corriente_a": -0.3679,
+          "factor_potencia": 0.5798,
+          "temperatura_c": 0.6936
+        },
+        "PC3": {
+          "voltaje_v": -0.2144,
+          "corriente_a": -0.0045,
+          "factor_potencia": 0.714,
+          "temperatura_c": -0.6665
+        },
+        "PC4": {
+          "voltaje_v": -0.6856,
+          "corriente_a": 0.7039,
+          "factor_potencia": -0.0301,
+          "temperatura_c": 0.1834
+        }
+      },
+      "auc_por_componente": {
+        "PC1": {
+          "auc_Nominal_vs_Elevada": 0.7496779868546997,
+          "auc_Nominal_vs_Critica": 0.8740695824898099
+        },
+        "PC2": {
+          "auc_Nominal_vs_Elevada": 0.429244792837281,
+          "auc_Nominal_vs_Critica": 0.42466078514061634
+        },
+        "PC3": {
+          "auc_Nominal_vs_Elevada": 0.49352404107383485,
+          "auc_Nominal_vs_Critica": 0.47529826829904454
+        },
+        "PC4": {
+          "auc_Nominal_vs_Elevada": 0.7408826818192379,
+          "auc_Nominal_vs_Critica": 0.8512800715867422
+        }
+      }
+    },
+    "C3": {
+      "eventos_criticos_total": {
+        "Antes de 2005": {
+          "n": 1374364,
+          "criticos": 66233,
+          "tasa": 0.048191745418244364
+        },
+        "Desde 2005": {
+          "n": 3125636,
+          "criticos": 158361,
+          "tasa": 0.05066520861674232
+        }
+      },
+      "error_clasificacion_test": {
+        "Antes de 2005": {
+          "n": 205719,
+          "Regresion Logistica": {
+            "errores": 33846,
+            "tasa_error": 0.1645253962930016
+          },
+          "XGBoost": {
+            "errores": 28532,
+            "tasa_error": 0.13869404381705142
+          },
+          "Red Neuronal": {
+            "errores": 28651,
+            "tasa_error": 0.13927250278292233
+          }
+        },
+        "Desde 2005": {
+          "n": 469239,
+          "Regresion Logistica": {
+            "errores": 78362,
+            "tasa_error": 0.16699805429642464
+          },
+          "XGBoost": {
+            "errores": 66122,
+            "tasa_error": 0.1409132659476301
+          },
+          "Red Neuronal": {
+            "errores": 66417,
+            "tasa_error": 0.14154194344459858
+          }
+        }
+      },
+      "z_criticos": -11.097982593845767,
+      "p_criticos": 1.2830736187960402e-28,
+      "z_error": {
+        "Regresion Logistica": -2.5116956720102803,
+        "XGBoost": -2.416997125654546,
+        "Red Neuronal": -2.467183605722979
+      },
+      "p_error": {
+        "Regresion Logistica": 0.012015265477676475,
+        "XGBoost": 0.015649140699977852,
+        "Red Neuronal": 0.013618051014269885
+      }
+    }
+  },
+  "figuras": [
+    {
+      "figura": 1,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_01.png",
+      "titulo": "Distribucion de clases, consumo, criticos por hora y por temperatura"
+    },
+    {
+      "figura": 2,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_02.png",
+      "titulo": "Criticos por zona y antiguedad, corriente y factor de potencia por clase"
+    },
+    {
+      "figura": 3,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_03.png",
+      "titulo": "Matriz de correlacion de variables fisicas, climaticas y de infraestructura"
+    },
+    {
+      "figura": 4,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_04.png",
+      "titulo": "Matrices de confusion normalizadas por clase real (test)"
+    },
+    {
+      "figura": 5,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_05.png",
+      "titulo": "Convergencia de la Red Neuronal por epoca y de XGBoost por arbol"
+    },
+    {
+      "figura": 6,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_06.png",
+      "titulo": "Recall y precision de la clase Sobrecarga Critica por escenario y modelo"
+    },
+    {
+      "figura": 7,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_07.png",
+      "titulo": "PCA fisico: cargas, varianza explicada y proyeccion por clase"
+    },
+    {
+      "figura": 8,
+      "archivo": "resultados/smartgrid\\figuras\\smartgrid_figura_08.png",
+      "titulo": "Eventos criticos y error de clasificacion segun antiguedad de la subestacion"
+    }
+  ]
+}

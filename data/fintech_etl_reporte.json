@@ -1,0 +1,98 @@
+{
+  "transacciones.filas_cargadas": 4284000,
+  "tx.monto.centinelas": 42343,
+  "tx.intentos_pin.centinelas": 0,
+  "cl.edad.centinelas": 0,
+  "cl.ingreso_anual.centinelas": 5176,
+  "cl.score_buro.centinelas": 4993,
+  "cl.antiguedad_meses.centinelas": 0,
+  "co.riesgo_historico.centinelas": 539,
+  "tx.monto_cero_o_negativo_real": 21365,
+  "moneda.mapeo": {
+    "mxn": "MXN",
+    "usd": "USD",
+    "eur": "EUR"
+  },
+  "dispositivo.mapeo": {
+    "android": "Android",
+    "ios": "iOS",
+    "web": "Web",
+    "pos_fisico": "POS_Fisico"
+  },
+  "segmento.mapeo": {
+    "masivo": "Masivo",
+    "preferente": "Preferente",
+    "banca_privada": "Banca_Privada"
+  },
+  "categoria_mcc.mapeo": {
+    "electronica": "Electronica",
+    "supermercado": "Supermercado",
+    "cripto": "Cripto",
+    "viajes": "Viajes",
+    "gaming": "Gaming",
+    "restaurantes": "Restaurantes"
+  },
+  "pais.mapeo": {
+    "mx": "MX",
+    "us": "US",
+    "co": "CO",
+    "br": "BR",
+    "es": "ES",
+    "ng": "NG"
+  },
+  "transacciones.filas_antes": 4284000,
+  "transacciones.filas_en_grupos_duplicados": 167172,
+  "transacciones.filas_exactamente_iguales_en_dup": 167172,
+  "transacciones.filas_despues": 4200000,
+  "clientes.filas_antes": 502500,
+  "clientes.filas_en_grupos_duplicados": 4997,
+  "clientes.filas_exactamente_iguales_en_dup": 4997,
+  "clientes.filas_despues": 500000,
+  "comercios.filas_antes": 50250,
+  "comercios.filas_en_grupos_duplicados": 498,
+  "comercios.filas_exactamente_iguales_en_dup": 498,
+  "comercios.filas_despues": 50000,
+  "tx.timestamp_invalido": 0,
+  "tx.huerfanos_cliente": 0,
+  "tx.huerfanos_comercio": 0,
+  "split.corte_train": "2025-09-13 11:04:00",
+  "split.corte_val": "2025-11-07 05:50:00",
+  "split.fraude_por_split": {
+    "test": 0.0611,
+    "train": 0.0612,
+    "val": 0.0612
+  },
+  "split.filas_por_split": {
+    "train": 2940013,
+    "test": 629999,
+    "val": 629988
+  },
+  "nulos_antes_de_imputar": {
+    "monto": 311296,
+    "monto_log": 311296,
+    "monto_sobre_ingreso": 580699,
+    "intentos_pin": 0,
+    "edad": 0,
+    "ingreso_anual": 291194,
+    "score_buro": 292432,
+    "antiguedad_meses": 0,
+    "riesgo_historico": 288866,
+    "moneda": 251702,
+    "dispositivo": 251521,
+    "segmento": 252708,
+    "categoria_mcc": 251782,
+    "pais": 249286
+  },
+  "medianas_train": {
+    "monto": 493.14,
+    "monto_log": 6.202818877847215,
+    "monto_sobre_ingreso": 0.043958405297832265,
+    "intentos_pin": 0.0,
+    "edad": 50.0,
+    "ingreso_anual": 132657.58,
+    "score_buro": 659.0,
+    "antiguedad_meses": 90.0,
+    "riesgo_historico": 0.0917
+  },
+  "tasa_fraude_global": 0.06121666666666667
+}

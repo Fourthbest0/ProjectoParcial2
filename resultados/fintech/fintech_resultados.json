@@ -1,0 +1,372 @@
+{
+  "fase2": {
+    "corr_con_fraude": {
+      "monto": 0.113,
+      "monto_sobre_ingreso": -0.0049,
+      "intentos_pin": 0.181,
+      "edad": -0.0006,
+      "ingreso_anual": -0.0016,
+      "score_buro": -0.0481,
+      "antiguedad_meses": 0.0006,
+      "riesgo_historico": -0.0013,
+      "hora": -0.0702,
+      "es_madrugada": 0.0964,
+      "pais_extranjero": -0.0001
+    }
+  },
+  "fase3": {
+    "filas": {
+      "train": 2940013,
+      "val": 629988,
+      "test": 629999,
+      "features": 58
+    },
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 14,
+      "convergio": true,
+      "seg": 12.3
+    },
+    "xgb": {
+      "techo_arboles": 1000,
+      "learning_rate": 0.05,
+      "arboles_optimos": 127,
+      "seg": 300.6
+    },
+    "nn": {
+      "epocas_entrenadas": 60,
+      "filas_train_usadas": 1000000,
+      "epoca_val_loss_minima": 17,
+      "epoca_divergencia_sostenida": 17,
+      "train_loss_en_mejor": 0.20570403337478638,
+      "val_loss_en_mejor": 0.2079378217458725,
+      "train_loss_final": 0.20291022956371307,
+      "val_loss_final": 0.21007515490055084,
+      "seg": 440.9
+    },
+    "metricas_test": {
+      "Regresion Logistica": {
+        "pr_auc": 0.20799777119278232,
+        "roc_auc": 0.7112109966567257,
+        "mejora_pr_auc_vs_lr": 0.0
+      },
+      "XGBoost": {
+        "pr_auc": 0.22506564545016639,
+        "roc_auc": 0.7223885995298382,
+        "mejora_pr_auc_vs_lr": 0.01706787425738407
+      },
+      "Red Neuronal": {
+        "pr_auc": 0.21118922941570883,
+        "roc_auc": 0.7095861085826735,
+        "mejora_pr_auc_vs_lr": 0.0031914582229265187
+      }
+    },
+    "tasa_fraude_test": 0.06111597002534925,
+    "A1_umbral": {
+      "Regresion Logistica": {
+        "umbral_elegido_en_val": 0.03806191717689403,
+        "val": {
+          "umbral": 0.03806191717689403,
+          "recall": 0.8,
+          "fpr": 0.5555756575610218,
+          "precision": 0.08582453934134786,
+          "tp": 30848,
+          "fp": 328583,
+          "fn": 7712,
+          "tn": 262845
+        },
+        "test": {
+          "umbral": 0.03806191717689403,
+          "recall": 0.7983793470638652,
+          "fpr": 0.5563114543462677,
+          "precision": 0.08543730336079333,
+          "tp": 30740,
+          "fp": 329056,
+          "fn": 7763,
+          "tn": 262440
+        },
+        "cumple_en_test": false,
+        "recall_maximo_en_test_con_fpr_menor_1.5%": 0.14297587200997325,
+        "umbral_para_eso": 0.2473038509593431,
+        "en_0.65": {
+          "umbral": 0.65,
+          "recall": 0.009246032776666753,
+          "fpr": 0.0002333067341114733,
+          "precision": 0.7206477732793523,
+          "tp": 356,
+          "fp": 138,
+          "fn": 38147,
+          "tn": 591358
+        },
+        "en_0.82": {
+          "umbral": 0.82,
+          "recall": 0.0012986001090824091,
+          "fpr": 4.564696971746216e-05,
+          "precision": 0.6493506493506493,
+          "tp": 50,
+          "fp": 27,
+          "fn": 38453,
+          "tn": 591469
+        }
+      },
+      "XGBoost": {
+        "umbral_elegido_en_val": 0.03616243973374367,
+        "val": {
+          "umbral": 0.03616243973374367,
+          "recall": 0.8,
+          "fpr": 0.5369596975456015,
+          "precision": 0.08853656926534278,
+          "tp": 30848,
+          "fp": 317573,
+          "fn": 7712,
+          "tn": 273855
+        },
+        "test": {
+          "umbral": 0.03616243973374367,
+          "recall": 0.7959639508609718,
+          "fpr": 0.5368928953027577,
+          "precision": 0.08801121139978807,
+          "tp": 30647,
+          "fp": 317570,
+          "fn": 7856,
+          "tn": 273926
+        },
+        "cumple_en_test": false,
+        "recall_maximo_en_test_con_fpr_menor_1.5%": 0.15474118899825987,
+        "umbral_para_eso": 0.2591208517551422,
+        "en_0.65": {
+          "umbral": 0.65,
+          "recall": 0.015816949328623743,
+          "fpr": 0.0003144569024980727,
+          "precision": 0.7660377358490567,
+          "tp": 609,
+          "fp": 186,
+          "fn": 37894,
+          "tn": 591310
+        },
+        "en_0.82": {
+          "umbral": 0.82,
+          "recall": 0.0017401241461704282,
+          "fpr": 1.5215656572487387e-05,
+          "precision": 0.881578947368421,
+          "tp": 67,
+          "fp": 9,
+          "fn": 38436,
+          "tn": 591487
+        }
+      },
+      "Red Neuronal": {
+        "umbral_elegido_en_val": 0.03267688676714897,
+        "val": {
+          "umbral": 0.03267688676714897,
+          "recall": 0.8,
+          "fpr": 0.559677593891395,
+          "precision": 0.08524914538063379,
+          "tp": 30848,
+          "fp": 331009,
+          "fn": 7712,
+          "tn": 260419
+        },
+        "test": {
+          "umbral": 0.03267688676714897,
+          "recall": 0.7805885255694361,
+          "fpr": 0.5357179084896602,
+          "precision": 0.0866313089095783,
+          "tp": 30055,
+          "fp": 316875,
+          "fn": 8448,
+          "tn": 274621
+        },
+        "cumple_en_test": false,
+        "recall_maximo_en_test_con_fpr_menor_1.5%": 0.1460145962652261,
+        "umbral_para_eso": 0.27154967188835144,
+        "en_0.65": {
+          "umbral": 0.65,
+          "recall": 0.021764537828221176,
+          "fpr": 0.0007269702584632863,
+          "precision": 0.6608832807570978,
+          "tp": 838,
+          "fp": 430,
+          "fn": 37665,
+          "tn": 591066
+        },
+        "en_0.82": {
+          "umbral": 0.82,
+          "recall": 0.004259408357790302,
+          "fpr": 5.748136927384124e-05,
+          "precision": 0.8282828282828283,
+          "tp": 164,
+          "fp": 34,
+          "fn": 38339,
+          "tn": 591462
+        }
+      }
+    },
+    "A2_top_interacciones": [
+      {
+        "var1": "monto",
+        "var2": "hora",
+        "fuerza": 0.020859112963080406
+      },
+      {
+        "var1": "score_buro",
+        "var2": "hora",
+        "fuerza": 0.01814011111855507
+      },
+      {
+        "var1": "monto",
+        "var2": "score_buro",
+        "fuerza": 0.017692409455776215
+      },
+      {
+        "var1": "riesgo_historico",
+        "var2": "hora",
+        "fuerza": 0.015438692644238472
+      },
+      {
+        "var1": "monto",
+        "var2": "riesgo_historico",
+        "fuerza": 0.015323685482144356
+      },
+      {
+        "var1": "es_madrugada",
+        "var2": "hora_sin",
+        "fuerza": 0.012809759005904198
+      },
+      {
+        "var1": "score_buro",
+        "var2": "riesgo_historico",
+        "fuerza": 0.01170729286968708
+      },
+      {
+        "var1": "intentos_pin",
+        "var2": "hora",
+        "fuerza": 0.011549761518836021
+      },
+      {
+        "var1": "intentos_pin",
+        "var2": "score_buro",
+        "fuerza": 0.010870616883039474
+      },
+      {
+        "var1": "monto",
+        "var2": "intentos_pin",
+        "fuerza": 0.009433558210730553
+      }
+    ],
+    "A2_importancia_gain": {
+      "intentos_pin": 1107.9864501953125,
+      "es_madrugada": 322.7535705566406,
+      "hora": 271.2547912597656,
+      "monto_log": 250.69476318359375,
+      "monto": 181.27586364746094,
+      "score_buro": 60.305030822753906,
+      "hora_cos": 49.29534149169922,
+      "riesgo_historico": 47.564918518066406,
+      "hora_sin": 45.37736511230469,
+      "nulo_monto": 17.74262046813965,
+      "monto_sobre_ingreso": 13.799065589904785,
+      "nulo_monto_log": 10.57812213897705,
+      "moneda_Desconocido": 8.243828773498535,
+      "pais_Desconocido": 7.52988338470459,
+      "nulo_monto_sobre_ingreso": 7.442365646362305
+    },
+    "A2_celdas": {
+      "p90_monto": 2614.93,
+      "mcc_alto_riesgo": [
+        "Restaurantes",
+        "Supermercado"
+      ],
+      "tabla": [
+        {
+          "monto_alto": 0,
+          "madrugada": 0,
+          "mcc_alto_riesgo": 0,
+          "tasa_fraude": 0.04189110559926606,
+          "n": 1948934
+        },
+        {
+          "monto_alto": 0,
+          "madrugada": 0,
+          "mcc_alto_riesgo": 1,
+          "tasa_fraude": 0.042316228151456116,
+          "n": 884956
+        },
+        {
+          "monto_alto": 0,
+          "madrugada": 1,
+          "mcc_alto_riesgo": 0,
+          "tasa_fraude": 0.08725972105662791,
+          "n": 650598
+        },
+        {
+          "monto_alto": 0,
+          "madrugada": 1,
+          "mcc_alto_riesgo": 1,
+          "tasa_fraude": 0.08897522839131893,
+          "n": 295217
+        },
+        {
+          "monto_alto": 1,
+          "madrugada": 0,
+          "mcc_alto_riesgo": 0,
+          "tasa_fraude": 0.10188830596457582,
+          "n": 216914
+        },
+        {
+          "monto_alto": 1,
+          "madrugada": 0,
+          "mcc_alto_riesgo": 1,
+          "tasa_fraude": 0.1038468208387314,
+          "n": 98029
+        },
+        {
+          "monto_alto": 1,
+          "madrugada": 1,
+          "mcc_alto_riesgo": 0,
+          "tasa_fraude": 0.2149991699407891,
+          "n": 72284
+        },
+        {
+          "monto_alto": 1,
+          "madrugada": 1,
+          "mcc_alto_riesgo": 1,
+          "tasa_fraude": 0.21649328656102576,
+          "n": 33068
+        }
+      ]
+    }
+  },
+  "figuras": [
+    {
+      "figura": 1,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_01.png",
+      "titulo": "Balance de clases, fraude por hora, distribucion del monto y fraude por MCC"
+    },
+    {
+      "figura": 2,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_02.png",
+      "titulo": "Tasa de fraude por dispositivo, moneda, intentos de PIN y segmento"
+    },
+    {
+      "figura": 3,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_03.png",
+      "titulo": "Matriz de correlacion de variables numericas"
+    },
+    {
+      "figura": 4,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_04.png",
+      "titulo": "Curvas Precision-Recall y Recall vs FPR de los tres modelos"
+    },
+    {
+      "figura": 5,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_05.png",
+      "titulo": "Convergencia de la Red Neuronal por epoca y de XGBoost por arbol"
+    },
+    {
+      "figura": 6,
+      "archivo": "resultados/fintech\\figuras\\fintech_figura_06.png",
+      "titulo": "Importancia de variables, interacciones principales y fraude por combinacion de factores"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "fase2": {
+    "corr_con_riesgo": {
+      "edad": -0.1445,
+      "n_sesiones": 0.0,
+      "duracion_promedio_sesion": -0.4131,
+      "duracion_max_sesion": -0.3196,
+      "paginas_promedio": -0.6972,
+      "tasa_rebote": 0.4217,
+      "pct_sesiones_movil": -0.0004,
+      "n_ordenes": -0.0,
+      "gasto_total": -0.0441,
+      "ticket_promedio": -0.2203,
+      "dias_envio": 0.6315,
+      "dias_envio_max": 0.5859,
+      "tasa_devoluciones": 0.2614,
+      "calificacion_promedio": -0.6767,
+      "pct_calif_baja": 0.379,
+      "suscripcion_prime": -0.3641
+    }
+  },
+  "fase3": {
+    "filas": {
+      "train": 560000,
+      "val": 120000,
+      "test": 120000,
+      "features": 36
+    },
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 55,
+      "convergio": true,
+      "seg": 10.9
+    },
+    "xgb": {
+      "techo_arboles": 1000,
+      "learning_rate": 0.05,
+      "arboles_optimos": 762,
+      "seg": 249.7
+    },
+    "nn": {
+      "epocas_entrenadas": 60,
+      "epoca_val_loss_minima": 18,
+      "epoca_divergencia_sostenida": 18,
+      "seg": 281.0
+    },
+    "metricas_test": {
+      "Regresion Logistica": {
+        "macro_f1": 0.8529028379605172,
+        "accuracy": 0.8618166666666667,
+        "recall_por_clase": {
+          "Bajo": 0.9194861776248682,
+          "Medio": 0.7873696994231353,
+          "Alto": 0.8444444444444444
+        },
+        "precision_por_clase": {
+          "Bajo": 0.9041976232169877,
+          "Medio": 0.7949929748371439,
+          "Alto": 0.8673988019604284
+        },
+        "log_loss": 0.34643599216588294
+      },
+      "XGBoost": {
+        "macro_f1": 0.8691359743578171,
+        "accuracy": 0.8769833333333333,
+        "recall_por_clase": {
+          "Bajo": 0.9261596445427983,
+          "Medio": 0.8142900516142091,
+          "Alto": 0.8607908106914071
+        },
+        "precision_por_clase": {
+          "Bajo": 0.9170118799000309,
+          "Medio": 0.815073697006534,
+          "Alto": 0.8817885590152064
+        },
+        "log_loss": 0.2934470821276403
+      },
+      "Red Neuronal": {
+        "macro_f1": 0.8676572811904455,
+        "accuracy": 0.8759333333333333,
+        "recall_por_clase": {
+          "Bajo": 0.9287702494770146,
+          "Medio": 0.8143153526970954,
+          "Alto": 0.8485089463220676
+        },
+        "precision_por_clase": {
+          "Bajo": 0.913389441469013,
+          "Medio": 0.8132659507264687,
+          "Alto": 0.8887552059231837
+        },
+        "log_loss": 0.29613848618576155
+      }
+    },
+    "B1": {
+      "tabla_top": [
+        {
+          "variable": "paginas_promedio",
+          "auc_Bajo_vs_Medio": 0.17718235046071018,
+          "auc_Medio_vs_Alto": 0.14187798639873136,
+          "media_Bajo": 7.456245972378383,
+          "media_Medio": 5.523977335055569,
+          "media_Alto": 3.606934914962862
+        },
+        {
+          "variable": "calificacion_promedio",
+          "auc_Bajo_vs_Medio": 0.20503682931410244,
+          "auc_Medio_vs_Alto": 0.22119148597653324,
+          "media_Bajo": 4.468291087755918,
+          "media_Medio": 3.868037987837385,
+          "media_Alto": 3.1809709015496144
+        },
+        {
+          "variable": "dias_envio",
+          "auc_Bajo_vs_Medio": 0.8045239013584284,
+          "auc_Medio_vs_Alto": 0.7251331956064665,
+          "media_Bajo": 2.4182346731001165,
+          "media_Medio": 3.861836586550729,
+          "media_Alto": 5.364565859919971
+        },
+        {
+          "variable": "dias_envio_max",
+          "auc_Bajo_vs_Medio": 0.7640836910259454,
+          "auc_Medio_vs_Alto": 0.6968928046838019,
+          "media_Bajo": 3.1503497280716055,
+          "media_Medio": 4.86881184092819,
+          "media_Alto": 6.552044380910907
+        },
+        {
+          "variable": "duracion_promedio_sesion",
+          "auc_Bajo_vs_Medio": 0.3254724094234709,
+          "auc_Medio_vs_Alto": 0.3063880249769952,
+          "media_Bajo": 282.9370755066461,
+          "media_Medio": 227.54997280131687,
+          "media_Alto": 172.8515764950202
+        },
+        {
+          "variable": "tasa_rebote",
+          "auc_Bajo_vs_Medio": 0.6721296944903583,
+          "auc_Medio_vs_Alto": 0.6558575995798828,
+          "media_Bajo": 0.18147705394819397,
+          "media_Medio": 0.3382390276372223,
+          "media_Alto": 0.4944132956944063
+        },
+        {
+          "variable": "pct_calif_baja",
+          "auc_Bajo_vs_Medio": 0.5219169014285938,
+          "auc_Medio_vs_Alto": 0.6460618574212577,
+          "media_Bajo": 0.0006841255492727759,
+          "media_Medio": 0.0220908607418136,
+          "media_Alto": 0.19315336346818585
+        },
+        {
+          "variable": "duracion_max_sesion",
+          "auc_Bajo_vs_Medio": 0.3797960827653111,
+          "auc_Medio_vs_Alto": 0.36546940611233164,
+          "media_Bajo": 429.8577229145982,
+          "media_Medio": 359.4608311420749,
+          "media_Alto": 287.80105272126553
+        }
+      ],
+      "xgb_Medio_vs_Alto_auc_test": 0.9655275366881351,
+      "xgb_Medio_vs_Alto_gain_top": {
+        "paginas_promedio": 2621.437744140625,
+        "calificacion_promedio": 1254.85546875,
+        "nulo_calificacion_promedio": 745.5117797851562,
+        "nulo_paginas_promedio": 692.9243774414062,
+        "pct_calif_baja": 600.1472778320312,
+        "dias_envio_max": 598.0809326171875,
+        "dias_envio": 582.1488037109375,
+        "tasa_rebote": 445.0127868652344
+      },
+      "las_4_pedidas": [
+        {
+          "variable": "dias_envio",
+          "auc_Bajo_vs_Medio": 0.8045239013584284,
+          "auc_Medio_vs_Alto": 0.7251331956064665
+        },
+        {
+          "variable": "duracion_promedio_sesion",
+          "auc_Bajo_vs_Medio": 0.3254724094234709,
+          "auc_Medio_vs_Alto": 0.3063880249769952
+        },
+        {
+          "variable": "tasa_rebote",
+          "auc_Bajo_vs_Medio": 0.6721296944903583,
+          "auc_Medio_vs_Alto": 0.6558575995798828
+        },
+        {
+          "variable": "tasa_devoluciones",
+          "auc_Bajo_vs_Medio": 0.573161757059795,
+          "auc_Medio_vs_Alto": 0.5643380688806511
+        }
+      ]
+    },
+    "B2": {
+      "varianza_por_componente": [
+        0.22907070824389503,
+        0.12342943597355403,
+        0.0967331142504667,
+        0.0626560268572511,
+        0.06241058286421939
+      ],
+      "varianza_acumulada_5": 0.5742998681893863,
+      "macro_f1": {
+        "LR_completo": 0.8529028379605172,
+        "XGB_completo": 0.8691359743578171,
+        "LR_5PC": 0.8128087978877238,
+        "XGB_5PC": 0.8204844608685931
+      },
+      "degradacion_LR": 0.04009404007279349,
+      "degradacion_XGB": 0.04865151348922403,
+      "brecha_LR_vs_XGB_completo": 0.01623313639729984,
+      "brecha_LR_vs_XGB_5PC": 0.007675662980869302
+    },
+    "B3": [
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Desconocido",
+        "reales_alto": 1361,
+        "falsos_negativos": 205,
+        "tasa_fn": 0.15062454077883908
+      },
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Email",
+        "reales_alto": 3625,
+        "falsos_negativos": 584,
+        "tasa_fn": 0.16110344827586207
+      },
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Organico",
+        "reales_alto": 3699,
+        "falsos_negativos": 638,
+        "tasa_fn": 0.17247904839145714
+      },
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Paid_Search",
+        "reales_alto": 3678,
+        "falsos_negativos": 684,
+        "tasa_fn": 0.1859706362153344
+      },
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Referido",
+        "reales_alto": 3735,
+        "falsos_negativos": 639,
+        "tasa_fn": 0.1710843373493976
+      },
+      {
+        "modelo": "Regresion Logistica",
+        "canal": "Social_Ads",
+        "reales_alto": 6537,
+        "falsos_negativos": 771,
+        "tasa_fn": 0.1179440110142267
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Desconocido",
+        "reales_alto": 1361,
+        "falsos_negativos": 203,
+        "tasa_fn": 0.14915503306392358
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Email",
+        "reales_alto": 3625,
+        "falsos_negativos": 497,
+        "tasa_fn": 0.13710344827586207
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Organico",
+        "reales_alto": 3699,
+        "falsos_negativos": 580,
+        "tasa_fn": 0.1567991349013247
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Paid_Search",
+        "reales_alto": 3678,
+        "falsos_negativos": 595,
+        "tasa_fn": 0.1617727025557368
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Referido",
+        "reales_alto": 3735,
+        "falsos_negativos": 558,
+        "tasa_fn": 0.1493975903614458
+      },
+      {
+        "modelo": "XGBoost",
+        "canal": "Social_Ads",
+        "reales_alto": 6537,
+        "falsos_negativos": 718,
+        "tasa_fn": 0.10983631635306716
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Desconocido",
+        "reales_alto": 1361,
+        "falsos_negativos": 220,
+        "tasa_fn": 0.16164584864070536
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Email",
+        "reales_alto": 3625,
+        "falsos_negativos": 531,
+        "tasa_fn": 0.14648275862068966
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Organico",
+        "reales_alto": 3699,
+        "falsos_negativos": 660,
+        "tasa_fn": 0.17842660178426603
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Paid_Search",
+        "reales_alto": 3678,
+        "falsos_negativos": 604,
+        "tasa_fn": 0.16421968461120173
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Referido",
+        "reales_alto": 3735,
+        "falsos_negativos": 636,
+        "tasa_fn": 0.17028112449799196
+      },
+      {
+        "modelo": "Red Neuronal",
+        "canal": "Social_Ads",
+        "reales_alto": 6537,
+        "falsos_negativos": 778,
+        "tasa_fn": 0.11901483861098364
+      }
+    ]
+  },
+  "figuras": [
+    {
+      "figura": 1,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_01.png",
+      "titulo": "Distribucion del riesgo, riesgo por canal, tasa de rebote y duracion de sesion por clase"
+    },
+    {
+      "figura": 2,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_02.png",
+      "titulo": "Logistica y compras: promedios por clase de riesgo"
+    },
+    {
+      "figura": 3,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_03.png",
+      "titulo": "Matriz de correlacion de variables agregadas por usuario"
+    },
+    {
+      "figura": 4,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_04.png",
+      "titulo": "Matrices de confusion normalizadas por clase real (test)"
+    },
+    {
+      "figura": 5,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_05.png",
+      "titulo": "Convergencia de la Red Neuronal por epoca y de XGBoost por arbol"
+    },
+    {
+      "figura": 6,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_06.png",
+      "titulo": "Variables que discriminan al riesgo Medio frente a Alto y Bajo"
+    },
+    {
+      "figura": 7,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_07.png",
+      "titulo": "Varianza explicada por PCA y Macro-F1 con variables completas vs 5 componentes"
+    },
+    {
+      "figura": 8,
+      "archivo": "resultados/ecommerce\\figuras\\ecommerce_figura_08.png",
+      "titulo": "Tasa de falsos negativos de la clase Riesgo Alto por canal y modelo"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Bases de datos (pesan cientos de MB, GitHub rechaza archivos de mas de 100 MB)
+bases/*.db
+
+# Datos intermedios que se regeneran con los etl_*.py
+data/*.parquet
+
+# Modelos entrenados (se regeneran con los run_*.py)
+resultados/**/*.keras
+resultados/**/*_xgb.json
+
+# Entornos virtuales y basura de Python
+entornodiez/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Otros
+.DS_Store
+Thumbs.db

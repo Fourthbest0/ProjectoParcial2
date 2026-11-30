@@ -1,0 +1,105 @@
+{
+  "filas_cargadas": {
+    "usuarios": 804000,
+    "sesiones": 3060000,
+    "ordenes": 1530000
+  },
+  "us.edad.centinelas": 8056,
+  "us.edad.fuera_de_14_100": 3946,
+  "se.duracion_seg.centinelas": 30636,
+  "se.paginas_vistas.centinelas": 30664,
+  "se.rebote.centinelas": 0,
+  "se.duracion_seg.negativos": 15216,
+  "se.paginas_vistas.negativos": 15221,
+  "od.total_pagado.centinelas": 15356,
+  "od.dias_envio.centinelas": 0,
+  "od.calificacion_estrellas.centinelas": 15415,
+  "od.total_pagado.cero_o_negativo": 7800,
+  "od.calificacion_estrellas.fuera_de_1_5": 7624,
+  "od.dias_envio.negativos": 0,
+  "canal_adquisicion.mapeo": {
+    "email": "Email",
+    "organico": "Organico",
+    "paid_search": "Paid_Search",
+    "referido": "Referido",
+    "social_ads": "Social_Ads"
+  },
+  "dispositivo_os.mapeo": {
+    "windows": "Windows",
+    "macos": "macOS",
+    "android": "Android",
+    "ios": "iOS"
+  },
+  "usuarios.filas_antes": 804000,
+  "usuarios.filas_en_grupos_duplicados": 7990,
+  "usuarios.filas_exactamente_iguales_en_dup": 7990,
+  "usuarios.filas_despues": 800000,
+  "sesiones.filas_antes": 3060000,
+  "sesiones.filas_en_grupos_duplicados": 119420,
+  "sesiones.filas_exactamente_iguales_en_dup": 119420,
+  "sesiones.filas_despues": 3000000,
+  "ordenes.filas_antes": 1530000,
+  "ordenes.filas_en_grupos_duplicados": 59761,
+  "ordenes.filas_exactamente_iguales_en_dup": 59761,
+  "ordenes.filas_despues": 1500000,
+  "sesiones.huerfanas": 0,
+  "ordenes.huerfanas": 0,
+  "target_nulos": 0,
+  "usuarios_sin_sesiones": 18893,
+  "usuarios_sin_ordenes": 122391,
+  "split.filas": {
+    "train": 560000,
+    "val": 120000,
+    "test": 120000
+  },
+  "clases_por_split": {
+    "0": {
+      "test": 0.482,
+      "train": 0.482,
+      "val": 0.482
+    },
+    "1": {
+      "test": 0.3294,
+      "train": 0.3294,
+      "val": 0.3294
+    },
+    "2": {
+      "test": 0.1886,
+      "train": 0.1886,
+      "val": 0.1886
+    }
+  },
+  "nulos_antes_de_imputar": {
+    "edad": 59329,
+    "duracion_promedio_sesion": 24895,
+    "duracion_max_sesion": 24895,
+    "paginas_promedio": 24957,
+    "tasa_rebote": 18893,
+    "pct_sesiones_movil": 23627,
+    "ticket_promedio": 140500,
+    "dias_envio": 122391,
+    "dias_envio_max": 122391,
+    "tasa_devoluciones": 122391,
+    "calificacion_promedio": 140784,
+    "pct_calif_baja": 140784
+  },
+  "medianas_train": {
+    "edad": 46.0,
+    "duracion_promedio_sesion": 233.66666666666666,
+    "duracion_max_sesion": 360.0,
+    "paginas_promedio": 6.0,
+    "tasa_rebote": 0.25,
+    "pct_sesiones_movil": 0.5,
+    "ticket_promedio": 645.1833333333334,
+    "dias_envio": 3.0,
+    "dias_envio_max": 4.0,
+    "tasa_devoluciones": 0.0,
+    "calificacion_promedio": 4.0,
+    "pct_calif_baja": 0.0
+  },
+  "distribucion_target": {
+    "0": 0.482,
+    "1": 0.3294,
+    "2": 0.1886
+  }
+}

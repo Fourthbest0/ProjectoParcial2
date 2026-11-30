@@ -1,0 +1,109 @@
+{
+  "filas_cargadas": {
+    "lecturas": 4590000,
+    "clima": 808000,
+    "subestaciones": 200
+  },
+  "lecturas.voltaje_v.texto_no_numerico": 86379,
+  "lecturas.voltaje_v.centinelas": 45394,
+  "lecturas.corriente_a.centinelas": 46016,
+  "lecturas.factor_potencia.centinelas": 45980,
+  "lecturas.consumo_kwh.centinelas": 0,
+  "lecturas.voltaje_v.cero_o_negativo": 22322,
+  "lecturas.corriente_a.cero_o_negativo": 23129,
+  "lecturas.factor_potencia.cero_o_negativo": 22985,
+  "lecturas.consumo_kwh.cero_o_negativo": 0,
+  "lecturas.factor_potencia.mayor_a_1": 0,
+  "lecturas.consumo_kwh.valla_5IQR": 457.2339999999999,
+  "lecturas.consumo_kwh.outlier_extremo": 0,
+  "lecturas.filas_antes": 4590000,
+  "lecturas.filas_en_grupos_duplicados": 179119,
+  "lecturas.filas_exactamente_iguales_en_dup": 172541,
+  "lecturas.filas_despues": 4500000,
+  "lecturas.sin_subestacion": 0,
+  "lecturas.sin_consumo_valido_descartadas": 0,
+  "clima.temperatura_c.centinelas": 8055,
+  "clima.humedad_pct.centinelas": 8038,
+  "clima.velocidad_viento.centinelas": 0,
+  "clima.temperatura_c.fuera_de_-30_60": 4023,
+  "clima.humedad_pct.fuera_de_0_100": 4027,
+  "clima.velocidad_viento.negativos": 0,
+  "clima.zona.mapeo": {
+    "sur_residencial": "Sur_Residencial",
+    "norte_industrial": "Norte_Industrial",
+    "bajio_manufactura": "Bajio_Manufactura",
+    "costa_turistica": "Costa_Turistica",
+    "centro_urbano": "Centro_Urbano"
+  },
+  "clima.zona_nula_descartadas": 48478,
+  "clima.filas_antes": 759522,
+  "clima.filas_en_grupos_duplicados": 14970,
+  "clima.filas_exactamente_iguales_en_dup": 14970,
+  "clima.filas_despues": 752018,
+  "clima.zonas_fuera_de_subestaciones": [],
+  "lecturas.sin_clima_en_esa_hora": 22557,
+  "split.corte_hora_idx": {
+    "train_hasta": 18390.0,
+    "val_hasta": 22344.0
+  },
+  "clase.umbrales_kwh": {
+    "P70_nominal_hasta": 146.298,
+    "P95_elevada_hasta": 199.903
+  },
+  "clase.distribucion_total": {
+    "0": 0.7,
+    "1": 0.2501,
+    "2": 0.0499
+  },
+  "clase.por_split": {
+    "0": {
+      "test": 0.7,
+      "train": 0.7,
+      "val": 0.6998
+    },
+    "1": {
+      "test": 0.2505,
+      "train": 0.25,
+      "val": 0.2503
+    },
+    "2": {
+      "test": 0.0495,
+      "train": 0.05,
+      "val": 0.0499
+    }
+  },
+  "nulos_antes_de_imputar": {
+    "voltaje_v": 415598,
+    "corriente_a": 333200,
+    "factor_potencia": 332912,
+    "temperatura_c": 22557,
+    "humedad_pct": 22296,
+    "velocidad_viento": 14442
+  },
+  "medianas_train": {
+    "voltaje_v": 220.0,
+    "corriente_a": 45.0,
+    "factor_potencia": 0.92,
+    "temperatura_c": {
+      "Bajio_Manufactura": 21.956,
+      "Centro_Urbano": 21.990000000000002,
+      "Costa_Turistica": 21.95,
+      "Norte_Industrial": 22.022,
+      "Sur_Residencial": 21.939999999999998
+    },
+    "humedad_pct": {
+      "Bajio_Manufactura": 54.9,
+      "Centro_Urbano": 54.875,
+      "Costa_Turistica": 55.1,
+      "Norte_Industrial": 54.98333333333333,
+      "Sur_Residencial": 55.0
+    },
+    "velocidad_viento": {
+      "Bajio_Manufactura": 13.995,
+      "Centro_Urbano": 14.03,
+      "Costa_Turistica": 14.054083333333335,
+      "Norte_Industrial": 13.942857142857145,
+      "Sur_Residencial": 14.028
+    }
+  }
+}
